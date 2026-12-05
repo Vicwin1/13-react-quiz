@@ -1,0 +1,126 @@
+.question h1 {
+  margin: 0;
+  color: #302f29;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 700;
+  letter-spacing: -1.4px;
+  line-height: 1.2;
+}
+
+.helper {
+  margin: 12px 0 25px;
+  color: #89857d;
+  font-size: 13px;
+}
+
+.answers {
+  display: grid;
+  gap: 11px;
+}
+
+.answer {
+  display: flex;
+  width: 100%;
+  min-height: 59px;
+  align-items: center;
+  gap: 15px;
+  padding: 0 17px;
+  color: #44423c;
+  background: #fff;
+  border: 1px solid #e8e4dd;
+  border-radius: 12px;
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.answer:hover {
+  background: #fff8f5;
+  border-color: #e8a18e;
+  transform: translateX(3px);
+}
+
+.answer:disabled {
+  cursor: default;
+}
+
+.answer:disabled:hover {
+  transform: none;
+}
+
+.correct,
+.correct:hover {
+  color: #426c4d;
+  background: #f0f7ef;
+  border-color: #9ac09d;
+}
+
+.incorrect,
+.incorrect:hover {
+  color: #9e4e42;
+  background: #fff2ef;
+  border-color: #e5a095;
+}
+
+.answer:focus-visible {
+  outline: 3px solid rgb(232 115 85 / 35%);
+  outline-offset: 2px;
+}
+
+.letter {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  place-items: center;
+  color: #8b877f;
+  background: #f5f3ef;
+  border-radius: 9px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.answerMark {
+  margin-left: auto;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.feedback {
+  margin: 18px 0 0;
+  color: #716d64;
+  text-align: center;
+  font-size: 12px;
+}
+
+.nextButton {
+  display: flex;
+  min-width: 180px;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 17px auto 0;
+  padding: 0 20px;
+  color: #fff;
+  background: #e87355;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms ease, transform 150ms ease;
+}
+
+.nextButton:hover {
+  background: #d96145;
+  transform: translateY(-1px);
+}
+
+.nextButton:focus-visible {
+  outline: 3px solid rgb(232 115 85 / 35%);
+  outline-offset: 2px;
+}

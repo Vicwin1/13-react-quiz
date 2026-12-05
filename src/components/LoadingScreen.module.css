@@ -1,0 +1,32 @@
+.loading {
+  display: grid;
+  flex: 1;
+  align-content: center;
+  justify-items: center;
+  min-height: 440px;
+  text-align: center;
+}
+
+.icon {
+  color: #e87355;
+  font-size: 36px;
+  animation: sparkle 900ms ease-in-out infinite alternate;
+}
+
+.loading h1 {
+  margin: 17px 0 7px;
+  color: #302f29;
+  font-size: 24px;
+  letter-spacing: -0.8px;
+}
+
+.loading p {
+  color: #89857d;
+  font-size: 13px;
+}
+
+@keyframes sparkle {
+  to {
+    transform: rotate(45deg) scale(1.15);
+  }
+}

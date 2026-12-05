@@ -1,0 +1,72 @@
+.result {
+  position: relative;
+  width: min(480px, 100%);
+  margin: auto;
+  padding: 58px 0 64px;
+  text-align: center;
+}
+
+.resultIcon {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 22px;
+  place-items: center;
+  color: #a15e43;
+  background: #f8e6db;
+  border-radius: 21px;
+  font-size: 32px;
+  transform: rotate(-8deg);
+}
+
+.eyebrow {
+  color: #89857d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.result h1 {
+  margin: 13px 0 13px;
+  font-size: clamp(42px, 6vw, 55px);
+}
+
+.message {
+  color: #77746c;
+  font-size: 14px;
+}
+
+.message strong {
+  color: #47443d;
+}
+
+.note {
+  margin: 13px 0 21px;
+  color: #aaa59c;
+  font-size: 10px;
+}
+
+.playButton {
+  max-width: 230px;
+  margin: 0 auto;
+}
+
+.confetti {
+  position: absolute;
+  top: 64px;
+  right: 24px;
+  color: #e3b764;
+  font-size: 31px;
+  transform: rotate(17deg);
+}
+
+@media (max-width: 500px) {
+  .result {
+    padding: 45px 0 52px;
+  }
+
+  .confetti {
+    top: 50px;
+    right: 0;
+  }
+}

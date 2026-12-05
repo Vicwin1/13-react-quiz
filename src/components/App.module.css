@@ -1,0 +1,146 @@
+.app {
+  width: min(1120px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 64px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8e4de;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #24231f;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1.3px;
+}
+
+.brandIcon {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  place-items: center;
+  color: #fff;
+  background: #e87355;
+  border-radius: 10px;
+  font-size: 19px;
+}
+
+.brandDot {
+  color: #e87355;
+}
+
+.headerTag {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #77756e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.headerTag span,
+.eyebrow span {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  background: #91aa7c;
+  border-radius: 50%;
+}
+
+.quiz {
+  width: min(700px, 100%);
+  margin: 49px auto 74px;
+}
+
+.quizTopline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.backButton {
+  border: 0;
+  background: transparent;
+  color: #858078;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.backButton span {
+  margin-right: 7px;
+}
+
+.questionCount {
+  color: #9c978e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.questionCount strong {
+  color: #383630;
+}
+
+.quizMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 29px 0 24px;
+}
+
+.categoryPill {
+  padding: 8px 12px;
+  color: #a2543f;
+  background: #f9e9e3;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 25px 0;
+  border-top: 1px solid #e8e4de;
+  color: #99958d;
+  text-align: center;
+  font-size: 11px;
+}
+
+.footer span {
+  margin-left: 5px;
+  color: #e87355;
+}
+
+@media (max-width: 700px) {
+  .app {
+    padding: 0 22px;
+  }
+
+  .header {
+    min-height: 74px;
+  }
+
+  .headerTag {
+    font-size: 10px;
+  }
+
+  .quiz {
+    margin: 34px auto 54px;
+  }
+}

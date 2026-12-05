@@ -1,0 +1,15 @@
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #5d5a53;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.icon {
+  color: #e87355;
+  font-size: 19px;
+  line-height: 1;
+}
